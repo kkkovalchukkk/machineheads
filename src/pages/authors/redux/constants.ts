@@ -1,0 +1,5 @@
+export const GET_AUTHORS = "GET_AUTHORS";
+
+export const SET_AUTHORS_LOADING = "SET_AUTHORS_LOADING";
+export const SET_AUTHORS_ERROR = "SET_AUTHORS_ERROR";
+export const SET_AUTHORS = "SET_AUTHORS";

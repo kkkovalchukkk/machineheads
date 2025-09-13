@@ -1,0 +1,4 @@
+export const GET_PROFILE = "GET_PROFILE";
+export const SET_PROFILE = "SET_PROFILE";
+export const SET_PROFILE_LOADING = "SET_PROFILE_LOADING";
+export const SET_PROFILE_ERROR = "SET_PROFILE_ERROR";
