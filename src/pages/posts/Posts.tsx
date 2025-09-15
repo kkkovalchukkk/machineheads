@@ -31,6 +31,7 @@ import { selectPostsStore, selectPostsData } from "./redux/selectors";
 import { getPosts } from "./redux/actions";
 import type { Post } from "./redux/types";
 import { useNavigate } from "react-router-dom";
+import formatDate from "../../utils/formatDate";
 
 const { Title, Text, Paragraph } = Typography;
 
@@ -54,14 +55,6 @@ const Posts: React.FC = () => {
 
   const handleRefresh = () => {
     dispatch(getPosts(currentPage));
-  };
-
-  const formatDate = (dateString: string) => {
-    return new Date(dateString).toLocaleDateString("ru-RU", {
-      year: "numeric",
-      month: "long",
-      day: "numeric",
-    });
   };
 
   if (error) {
